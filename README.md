@@ -1,136 +1,75 @@
-<!-- ============================= -->
-<!--        COSMIC HEADER         -->
-<!-- ============================= -->
+<!-- ===================== PREMIUM HEADER ===================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=gradient&text=Arya%20Sumant&fontSize=55&fontAlignY=40&animation=fadeIn&desc=AI%20Systems%20Architect%20•%20LLM%20Engineer%20•%20Full%20Stack%20AI&descAlignY=65&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F2027,50:203A43,100:2C5364&text=Arya%20Sumant&fontSize=55&fontAlignY=40&animation=fadeIn&fontColor=E0FFFF&desc=AI%20Systems%20Architect%20%7C%20LLM%20Engineer%20%7C%20Software%20Designer&descAlignY=65&descAlign=50"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Designing+Scalable+AI+Infrastructure;LLM+%7C+RAG+%7C+Agentic+AI;Mathematics+Driven+Intelligence;Production-Grade+AI+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=900&lines=System+Design+Focused;Software+Architecture+Enthusiast;LLM+%7C+RAG+%7C+Agentic+AI;Research+Driven+Engineering" />
 </p>
 
 ---
 
-# 🧠 SYSTEMS THINKING
+# 🧠 ABOUT
 
-I architect intelligent systems — not just models.
+🎓 BSc (Hons) Data Science & Artificial Intelligence  
+Indian Institute of Technology, Guwahati  
 
-My work revolves around:
+I approach AI as a systems problem — not just a modeling task.
 
-• Retrieval-grounded reasoning  
-• LLM orchestration  
-• Agentic workflows  
-• Scalable AI infrastructure  
-• Secure full-stack integrations  
-• Production-grade ML deployment  
+My focus lies in:
 
-I build intelligence that retrieves, reasons, adapts and scales.
+• System Design Thinking  
+• Scalable Software Architecture  
+• Research-Oriented AI Development  
+• Retrieval-Augmented Intelligence  
+• Production-Ready Engineering  
 
----
-
-# 💻 TECHNOLOGY MATRIX
-
-## 🧩 Languages
-`Python` • `JavaScript` • `Java` • `C++` • `C` • `R`
+I believe robust architecture is more powerful than isolated models.
 
 ---
 
-## 🤖 Artificial Intelligence
-`Machine Learning`  
-`Deep Learning`  
-`Large Language Models`  
-`Retrieval-Augmented Generation`  
-`Agentic AI`  
-`Model Optimization`  
-`Feature Engineering`  
-`Statistical Modeling`
+# 💻 PROGRAMMING LANGUAGES
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,r" />
+</p>
 
 ---
 
-## ⚙️ Infrastructure & Frameworks
-`PyTorch` • `TensorFlow` • `HuggingFace`  
-`FastAPI` • `Streamlit`  
-`AWS EC2` • `Databricks`  
-`MERN Stack` • `Git`
+# ⚙️ ENGINEERING STACK
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,react,next,nodejs,fastapi,aws,git,mongodb,tailwind" />
+</p>
 
 ---
 
-## 🌐 Full Stack Engineering
-`React` • `Next.js` • `Tailwind CSS` • `Node.js`
+# 🧩 ENGINEERING PHILOSOPHY
 
-Engineered:
+I operate with a researcher’s mindset and an architect’s discipline.
 
-• Secure role-based authentication  
-• OAuth integrations  
-• Payment gateway systems  
-• Scalable REST APIs  
-• Component-driven UI systems  
+• Design before development  
+• Scale before complexity  
+• Optimize before deployment  
+• Measure before assumption  
 
----
+Core domains of interest:
 
-# 🚀 ARCHITECTED SYSTEMS
-
-## 🧠 Domain-Specific RAG Architecture
-
-A retrieval-augmented intelligence layer transforming long-form video knowledge into an interactive semantic engine.
-
-• Vector embedding search  
-• Retrieval-depth optimization  
-• Context-grounded generation  
-• Hallucination reduction pipeline  
-• Structured retrieval → reasoning → generation architecture  
+- Software Architecture Patterns  
+- Distributed System Thinking  
+- LLM System Orchestration  
+- Retrieval Engineering  
+- Intelligent Workflow Design  
+- Backend Scalability  
 
 ---
 
-## 🎓 AI-Powered Full-Stack EdTech Platform
-
-A scalable MERN-based AI system integrating automation and intelligence.
-
-• Role-based access control  
-• AI-driven quiz generation  
-• Automated content workflows  
-• Backend performance optimization  
-• Secure payment architecture  
-• Production-ready scalable system design  
-
----
-
-## 🌿 CNN-Based Vision Intelligence
-
-• Stratified validation framework  
-• Class imbalance mitigation  
-• Regularization & augmentation strategy  
-• Real-time inference API  
-
----
-
-## 🎬 Ensemble Predictive Intelligence
-
-• Random Forest architecture  
-• Advanced feature engineering  
-• Precision-driven evaluation strategy  
-• Real-time prediction pipeline  
-
----
-
-# 📊 AI ENGINEER METRICS
+# 📊 TECHNICAL INTELLIGENCE
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AryaSumant9045&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AryaSumant9045&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AryaSumant9045&theme=tokyonight"/>
-</p>
-
----
-
-# 🧬 CODE EVOLUTION MAP (3D Contribution Visual)
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AryaSumant9045&theme=algolia&no-frame=true&row=1&column=6" />
 </p>
 
 <p align="center">
@@ -139,7 +78,7 @@ A scalable MERN-based AI system integrating automation and intelligence.
 
 ---
 
-# 🌍 CONNECT
+# 🌐 CONNECT
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arya-sumant-07a285316/">
@@ -159,5 +98,5 @@ A scalable MERN-based AI system integrating automation and intelligence.
 ---
 
 <p align="center">
-Building intelligent infrastructure — beyond repositories.
+Building intelligent infrastructure through design, research, and architecture.
 </p>
