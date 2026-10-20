@@ -84,7 +84,7 @@ Core domains of interest:
   <a href="https://www.linkedin.com/in/arya-sumant-07a285316/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="https://myportforlio-arya.netlify.app/">
+  <a href="https://aryasumant9045.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel"/>
   </a>
 </p>
